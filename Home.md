@@ -6,7 +6,7 @@ To do list
 ==========
 
 03/19/2016
- - Find a way to determine the system connection folder. Currently it's hardcoded as "/etc/NetworkManager/system-connections/" and that may be different on other distros/versions. Perhaps via a preferences dialog box.
+ - Find a way to determine the system connection folder. Currently it's hardcoded as "/etc/NetworkManager/system-connections/" and that may be different on other distros and/or versions. Perhaps via a preferences dialog box.
 
 - Add a Preferences Dialog and accompanying ini file.
 
