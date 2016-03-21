@@ -3,7 +3,7 @@
 
 ![](https://github.com/Gwiz65/gvpngate/blob/master/gvpngate.png)
 
-Gvpngate is a VPN Gate frontend for Gnome Network Manager.  Gvpngate will will create OpenVPN connections entries based on the vpn list provided by the VPN Gate project.  For more information concerning the VPN Gate project please visit http://www.vpngate.net.  Valid connections will remain in Gnome Network Manager, even after Gvpngate is closed.  To remove connections created by Gvpngate, use Gnome's Network Settings dialog.  Gvpngate is not required to be running to use the created connections.
+Gvpngate is a VPN Gate frontend for Gnome Network Manager.  Gvpngate will will create OpenVPN connection entries based on the vpn list provided by the VPN Gate project.  For more information concerning the VPN Gate project please visit http://www.vpngate.net.  Valid connections will remain in Gnome Network Manager, even after Gvpngate is closed.  To remove connections created by Gvpngate, use Gnome's Network Settings dialog.  Gvpngate is not required to be running to use the created connections.
 
 ***
 _**News**_
