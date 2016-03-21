@@ -1,4 +1,6 @@
 ## Gvpngate
 
-![](https://github.com/Gwiz65/gvpngate/blob/master/gvpngate.png)
+![](http://github.com/Gwiz65/gvpngate/blob/master/gvpngate.png)
+
+[Latest Version](http://github.com/Gwiz65/gvpngate/releases)
 
