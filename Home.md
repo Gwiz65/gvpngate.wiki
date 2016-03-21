@@ -9,7 +9,7 @@ Gvpngate is a VPN Gate frontend for Gnome Network Manager.  Gvpngate will will c
 _**News**_
 
 03/20/2016
-- Version 0.34 released.
+- Version 0.43 released.
 
 <http://github.com/Gwiz65/gvpngate/releases/tag/v0.43>
 
