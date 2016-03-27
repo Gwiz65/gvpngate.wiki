@@ -11,6 +11,9 @@ _**[Gvpngate Website](http://gwiz65.github.io/gvpngate/)**_
 ***
 _**News**_
 
+03/26/2016
+- [Version 0.46](http://github.com/Gwiz65/gvpngate/releases/tag/v0.46) released.
+
 03/22/2016
 - [Version 0.45](http://github.com/Gwiz65/gvpngate/releases/tag/v0.45) released. Fixed configure error. (Note to self: don't edit files with a Windows editor)
 
