@@ -6,22 +6,22 @@
 Gvpngate is a VPN Gate frontend for Gnome Network Manager.  Gvpngate will will create OpenVPN connection entries based on the vpn list provided by the VPN Gate project. Visit the project website for more details.
 
 
-_**[Gvpngate Website](http://gwiz65.github.io/gvpngate/)**_
+_**[Gvpngate Website](https://gwiz65.github.io/gvpngate/)**_
 
 ***
 _**News**_
 
 03/26/2016
-- [Version 0.46](http://github.com/Gwiz65/gvpngate/releases/tag/v0.46) released.
+- [Version 0.46](https://github.com/Gwiz65/gvpngate/releases/tag/v0.46) released.
 
 03/22/2016
-- [Version 0.45](http://github.com/Gwiz65/gvpngate/releases/tag/v0.45) released. Fixed configure error. (Note to self: don't edit files with a Windows editor)
+- [Version 0.45](https://github.com/Gwiz65/gvpngate/releases/tag/v0.45) released. Fixed configure error. (Note to self: don't edit files with a Windows editor)
 
 03/22/2016
-- [Version 0.44](http://github.com/Gwiz65/gvpngate/releases/tag/v0.44) released.
+- [Version 0.44](https://github.com/Gwiz65/gvpngate/releases/tag/v0.44) released.
 
 03/20/2016
-- [Version 0.43](http://github.com/Gwiz65/gvpngate/releases/tag/v0.43) released.
+- [Version 0.43](https://github.com/Gwiz65/gvpngate/releases/tag/v0.43) released.
 
 ***
 
@@ -36,5 +36,3 @@ _**To do list**_
 - Change use of system() calls to fork()/exec() calls for security.
 
 - Add some "real" error-handling to replace "This sucks!" messages.
-
- 
