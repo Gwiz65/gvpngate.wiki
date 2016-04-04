@@ -11,6 +11,9 @@ _**[Gvpngate Website](https://gwiz65.github.io/gvpngate/)**_
 ***
 _**News**_
 
+04/03/2016
+- [Version 0.47](https://github.com/Gwiz65/gvpngate/releases/tag/v0.47) released.
+
 03/26/2016
 - [Version 0.46](https://github.com/Gwiz65/gvpngate/releases/tag/v0.46) released.
 
