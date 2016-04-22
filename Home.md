@@ -10,7 +10,7 @@ _**[Gvpngate Website](https://gwiz65.github.io/gvpngate/)**_
 
 
 _**[Gvpngate Forum](http://ost.io/@Gwiz65/gvpngate/)**_
-Feedback welcome.
+
 
 
 ***
