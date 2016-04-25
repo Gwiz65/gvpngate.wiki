@@ -16,6 +16,9 @@ _**[Gvpngate Forum](http://ost.io/@Gwiz65/gvpngate/)**_
 ***
 _***News***_
 
+04/24/2016
+ - [Version 0.53](https://github.com/Gwiz65/gvpngate/releases/tag/v0.53) released.
+
 04/17/2016
  - [Version 0.52](https://github.com/Gwiz65/gvpngate/releases/tag/v0.52) released.
 
