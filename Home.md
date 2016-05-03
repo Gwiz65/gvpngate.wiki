@@ -53,7 +53,7 @@ _***News***_
 
 _**To do list**_
 
- - Find a way to determine the system connection folder. Currently it's hardcoded as "/etc/NetworkManager/system-connections/" and that may be different on other distros and/or versions. Perhaps via a preferences dialog box.
+- Probably not a good idea to have multiple instances of Gvpngate running simultaneously. Need to check for any other Gvpngate processes on start-up.
 
 - Add a Preferences Dialog and accompanying ini file.
 
