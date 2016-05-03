@@ -14,6 +14,19 @@ _**[Gvpngate Forum](http://ost.io/@Gwiz65/gvpngate/)**_
 
 
 ***
+_**To do list**_
+
+Updated 5-3-2016
+
+- Probably not a good idea to have multiple instances of Gvpngate running simultaneously. Need to check for any other Gvpngate processes on start-up.
+
+- Add a Preferences Dialog and accompanying ini file.
+
+- Preference setting for custom DNS, for example, Google's (8.8.8.8;8.8.4.4). Currently it is set to Auto when connection is created. This can be set in Network Manager after connection is created, but it would be nice to have set before the connection ever attempts to connect.
+
+- Add some "real" error-handling to replace "This sucks!" messages.
+
+***
 _***News***_
 
 04/24/2016
@@ -48,16 +61,3 @@ _***News***_
 
 03/20/2016
 - [Version 0.43](https://github.com/Gwiz65/gvpngate/releases/tag/v0.43) released.
-
-***
-
-_**To do list**_
-Updated 5-3-2016
-
-- Probably not a good idea to have multiple instances of Gvpngate running simultaneously. Need to check for any other Gvpngate processes on start-up.
-
-- Add a Preferences Dialog and accompanying ini file.
-
-- Preference setting for custom DNS, for example, Google's (8.8.8.8;8.8.4.4). Currently it is set to Auto when connection is created. This can be set in Network Manager after connection is created, but it would be nice to have set before the connection ever attempts to connect.
-
-- Add some "real" error-handling to replace "This sucks!" messages.
