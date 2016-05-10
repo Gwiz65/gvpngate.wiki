@@ -25,6 +25,7 @@ Updated 5-3-2016
 
 ***
 _***News***_
+
 05/07/2016
  - [Version 0.54](https://github.com/Gwiz65/gvpngate/releases/tag/v0.54) released. Works with SELinux enabled now.
 
