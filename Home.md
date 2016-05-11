@@ -13,7 +13,7 @@ _**[Gvpngate Website](https://gwiz65.github.io/gvpngate/)**_
 ***
 _**To do list**_
 
-Updated 5-10-2016
+Updated 5/10/2016
 
 - Add a Preferences Dialog and accompanying ini file.
 
