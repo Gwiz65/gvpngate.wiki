@@ -13,9 +13,7 @@ _**[Gvpngate Website](https://gwiz65.github.io/gvpngate/)**_
 ***
 _**To do list**_
 
-Updated 5-3-2016
-
-- Probably not a good idea to have multiple instances of Gvpngate running simultaneously. Need to check for any other Gvpngate processes on start-up.
+Updated 5-10-2016
 
 - Add a Preferences Dialog and accompanying ini file.
 
