@@ -6,7 +6,7 @@
 Gvpngate is a VPN Gate frontend for Gnome Network Manager.  Gvpngate will will create OpenVPN connection entries based on the vpn list provided by the VPN Gate project. Visit the project website for more details.
 
 
-**## [Gvpngate Website](https://gwiz65.github.io/gvpngate/)**
+##**[Gvpngate Website](https://gwiz65.github.io/gvpngate/)**
 
 ***
 _**To do list**_
