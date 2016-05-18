@@ -22,6 +22,9 @@ Updated 5/10/2016
 ***
 _***News***_
 
+05/16/2016
+ - [Version 0.55](https://github.com/Gwiz65/gvpngate/releases/tag/v0.55) released. Added routine for single-instance running only. Made suid slightly more secure and lots of code cleanup.
+
 05/07/2016
  - [Version 0.54](https://github.com/Gwiz65/gvpngate/releases/tag/v0.54) released. Works with SELinux enabled now.
 
